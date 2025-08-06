@@ -1,0 +1,40 @@
+# اطلاعات اصلی پلاگین
+name: DigiKirKonPlugin
+version: '1.0.0'
+description: 'پلاگین بن مخصوص که فقط با مود مخصوص قابل بای‌پس است'
+author: 'DigiKirKon Development Team'
+website: 'https://github.com/digikirkon/minecraft-plugin'
+
+# تنظیمات فنی
+main: ir.minecraft.digikirkon.DigiKirKonPlugin
+api-version: '1.20'
+
+# حداقل نسخه‌های مورد نیاز
+folia-supported: true
+
+# دستورات
+commands:
+  DigiKirKon:
+    description: 'دستور اصلی مدیریت بن مخصوص'
+    usage: '/DigiKirKon <kirkon|unkirkon|list|info|reload> [player] [reason]'
+    permission: digikirkon.admin
+    aliases: [dkk, digikirkon]
+
+# مجوزها
+permissions:
+  digikirkon.admin:
+    description: 'مجوز استفاده از تمام دستورات DigiKirKon'
+    default: op
+  digikirkon.bypass:
+    description: 'مجوز عبور از بن (فقط برای تست)'
+    default: false
+  digikirkon.notify:
+    description: 'دریافت اطلاعیه‌های مدیریتی'
+    default: op
+
+# وابستگی‌ها
+depend: []
+softdepend: []
+
+# تنظیمات Load Order
+load: POSTWORLD

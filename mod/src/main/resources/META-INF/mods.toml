@@ -1,0 +1,60 @@
+# The mod loader version
+modLoader="javafml"
+# The mod loader version range
+loaderVersion="[47,)"
+# The license for you mod
+license="All Rights Reserved"
+# A URL to refer people to when problems occur with this mod
+issueTrackerURL="https://github.com/digikirkon/minecraft-mod/issues"
+
+[[mods]]
+# The mod ID for your mod
+modId="digikirkon"
+# The version of your mod
+version="1.0.0"
+# A display name for your mod
+displayName="DigiKirKon Mod"
+# A URL to query for updates for this mod
+#updateJSONURL="https://change.me.example.invalid/updates.json"
+# A URL for the mod's homepage
+#displayURL="https://change.me.to.your.mods.homepage.example.invalid/"
+# A file name (in the root of the mod JAR) containing a logo for display
+logoFile="digikirkon_logo.png"
+# A text field displayed in the mod UI
+credits="DigiKirKon Development Team"
+# A text field displayed in the mod UI
+authors="DigiKirKon Team"
+# The description text for the mod (multi line!) ({} gets replaced with mod id)
+description='''
+مود DigiKirKon برای Minecraft Forge 1.20.1
+
+این مود اجازه ورود به بازیکنان بن شده در سرورهای مخصوص را می‌دهد.
+ویژگی‌های مود:
+- امکان ورود به سرورهایی که شما را بن کرده‌اند
+- سیستم امنیتی قوی برای جلوگیری از استفاده همزمان با مودهای دیگر
+- سازگار با نسخه 1.20.1 Minecraft
+
+هشدار: هیچ مود دیگری نصب نکنید! این مود فقط به تنهایی کار می‌کند.
+'''
+
+# A dependency - use the . to indicate dependency for a specific modid. Dependencies are optional.
+[[dependencies.digikirkon]]
+    # The mod ID of the dependency
+    modId="forge"
+    # Does this dependency have to exist - if not, ordering below must be specified
+    mandatory=true
+    # The version range of the dependency
+    versionRange="[47.3.0,)"
+    # An ordering relationship for the dependency - BEFORE or AFTER required if the relationship is not mandatory
+    ordering="NONE"
+    # Side this dependency is applied on - BOTH, CLIENT or SERVER
+    side="BOTH"
+
+# Another dependency
+[[dependencies.digikirkon]]
+    modId="minecraft"
+    mandatory=true
+    # This version range declares a minimum of the current minecraft version up to the next major version
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
